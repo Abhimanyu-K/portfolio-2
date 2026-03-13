@@ -1,0 +1,93 @@
+/* Desktop Icon */
+.desktop-icon {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xs);
+  cursor: pointer;
+  border-radius: var(--border-radius-md);
+  transition: background var(--transition-fast), transform var(--transition-fast);
+  user-select: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.desktop-icon:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: scale(1.05);
+}
+
+.desktop-icon:active {
+  transform: scale(0.95);
+}
+
+/* Ripple effect on click */
+.desktop-icon::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.desktop-icon:active::before {
+  width: 100px;
+  height: 100px;
+}
+
+/* Icon Image Container */
+.icon-image {
+  width: var(--icon-size-desktop);
+  height: var(--icon-size-desktop);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+/* Placeholder for icons (using emoji) */
+.icon-placeholder {
+  font-size: 48px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+/* Icon Label */
+.icon-label {
+  font-size: 13px;
+  color: #ffffff;
+  text-align: center;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  padding: 2px 6px;
+  border-radius: 3px;
+  max-width: 90px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.desktop-icon:hover .icon-label {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Selected State */
+.desktop-icon.selected {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.desktop-icon.selected .icon-label {
+  background: var(--color-accent);
+}

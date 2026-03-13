@@ -1,0 +1,52 @@
+/* CSS Variables */
+
+:root {
+  /* Colors - Windows 11 Light Theme */
+  --color-bg-desktop: #f3f3f3;
+  --color-bg-taskbar: rgba(243, 243, 243, 0.7);
+  --color-bg-window: #ffffff;
+  --color-accent: #0067c0;
+  --color-accent-hover: #005a9e;
+  --color-text-primary: #1c1c1c;
+  --color-text-secondary: #5f5f5f;
+  --color-border: #e5e5e5;
+  --color-shadow: rgba(0, 0, 0, 0.1);
+  --color-overlay: rgba(0, 0, 0, 0.3);
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Sizes */
+  --taskbar-height: 48px;
+  --icon-size-desktop: 64px;
+  --icon-size-taskbar: 24px;
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+
+  /* Transitions */
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Z-index layers */
+  --z-desktop: 1;
+  --z-icons: 10;
+  --z-windows: 100;
+  --z-taskbar: 1000;
+  --z-modal: 2000;
+}
+
+/* Dark Mode (for future use) */
+.dark-mode {
+  --color-bg-desktop: #202020;
+  --color-bg-taskbar: rgba(28, 28, 28, 0.7);
+  --color-bg-window: #2b2b2b;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b4b4b4;
+  --color-border: #3c3c3c;
+}

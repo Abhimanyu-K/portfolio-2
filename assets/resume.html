@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: white;
+      padding: 40px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+      border-bottom: 3px solid #0067c0;
+      padding-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 36px;
+      color: #1c1c1c;
+      margin-bottom: 10px;
+    }
+
+    .contact-info {
+      font-size: 14px;
+      color: #5f5f5f;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .contact-info a {
+      color: #0067c0;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      font-size: 24px;
+      color: #0067c0;
+      border-bottom: 2px solid #e5e5e5;
+      padding-bottom: 8px;
+      margin-bottom: 15px;
+    }
+
+    .job, .education-item, .project {
+      margin-bottom: 20px;
+    }
+
+    .job-header, .education-header, .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 8px;
+    }
+
+    .job-title, .degree, .project-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: #1c1c1c;
+    }
+
+    .company, .school {
+      font-size: 16px;
+      color: #5f5f5f;
+      font-style: italic;
+    }
+
+    .date {
+      font-size: 14px;
+      color: #5f5f5f;
+      white-space: nowrap;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-top: 8px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-tag {
+      background: #f0f0f0;
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 14px;
+      color: #1c1c1c;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <div class="contact-info">
+      <span>📧 email@example.com</span>
+      <span>📱 (555) 123-4567</span>
+      <span>🔗 <a href="https://linkedin.com/in/yourname" target="_blank">linkedin.com/in/yourname</a></span>
+      <span>💻 <a href="https://github.com/yourname" target="_blank">github.com/yourname</a></span>
+    </div>
+  </header>
+
+  <section>
+    <h2>Professional Summary</h2>
+    <p>
+      Experienced software developer with expertise in full-stack development,
+      specializing in modern web technologies and cloud solutions. Passionate
+      about creating elegant, user-friendly applications that solve real-world problems.
+      Strong background in JavaScript, React, and Node.js with a proven track record
+      of delivering high-quality code and leading development teams.
+    </p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="job-header">
+        <div>
+          <div class="job-title">Senior Software Engineer</div>
+          <div class="company">Tech Company Inc.</div>
+        </div>
+        <div class="date">Jan 2022 - Present</div>
+      </div>
+      <ul>
+        <li>Led development of customer-facing web application serving 100K+ users</li>
+        <li>Implemented CI/CD pipeline reducing deployment time by 60%</li>
+        <li>Mentored junior developers and conducted code reviews</li>
+        <li>Architected microservices infrastructure using Node.js and Docker</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div>
+          <div class="job-title">Software Developer</div>
+          <div class="company">Startup Solutions</div>
+        </div>
+        <div class="date">Jun 2019 - Dec 2021</div>
+      </div>
+      <ul>
+        <li>Built RESTful APIs using Node.js and Express serving 50K+ requests/day</li>
+        <li>Developed responsive front-end interfaces with React and TypeScript</li>
+        <li>Optimized database queries improving performance by 40%</li>
+        <li>Collaborated with design team to implement pixel-perfect UI components</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div>
+          <div class="job-title">Junior Developer</div>
+          <div class="company">Web Agency Co.</div>
+        </div>
+        <div class="date">Jan 2018 - May 2019</div>
+      </div>
+      <ul>
+        <li>Developed custom WordPress themes and plugins for client websites</li>
+        <li>Implemented responsive designs using HTML5, CSS3, and JavaScript</li>
+        <li>Maintained and updated existing client websites</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+
+    <div class="education-item">
+      <div class="education-header">
+        <div>
+          <div class="degree">Bachelor of Science in Computer Science</div>
+          <div class="school">University Name</div>
+        </div>
+        <div class="date">2015 - 2019</div>
+      </div>
+      <p>GPA: 3.8/4.0 | Dean's List 2017-2019</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <span class="skill-tag">JavaScript</span>
+      <span class="skill-tag">TypeScript</span>
+      <span class="skill-tag">React</span>
+      <span class="skill-tag">Node.js</span>
+      <span class="skill-tag">Express</span>
+      <span class="skill-tag">Python</span>
+      <span class="skill-tag">SQL</span>
+      <span class="skill-tag">MongoDB</span>
+      <span class="skill-tag">Git</span>
+      <span class="skill-tag">Docker</span>
+      <span class="skill-tag">AWS</span>
+      <span class="skill-tag">REST APIs</span>
+      <span class="skill-tag">GraphQL</span>
+      <span class="skill-tag">HTML5</span>
+      <span class="skill-tag">CSS3</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="project">
+      <div class="project-header">
+        <div class="project-title">Windows 11 Portfolio</div>
+        <div class="date">2026</div>
+      </div>
+      <p>
+        Interactive portfolio website mimicking Windows 11 interface with draggable
+        windows, browser simulation, and modern web technologies. Built with vanilla
+        JavaScript, CSS3, and HTML5.
+      </p>
+    </div>
+
+    <div class="project">
+      <div class="project-header">
+        <div class="project-title">E-Commerce Platform</div>
+        <div class="date">2024</div>
+      </div>
+      <p>
+        Full-stack e-commerce solution with React frontend, Node.js backend,
+        Stripe payment integration, and MongoDB database. Handles 1000+ transactions/month.
+      </p>
+    </div>
+
+    <div class="project">
+      <div class="project-header">
+        <div class="project-title">Task Management App</div>
+        <div class="date">2023</div>
+      </div>
+      <p>
+        React Native mobile app for task management with offline support, push
+        notifications, and cloud sync. Available on iOS and Android.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul>
+      <li>AWS Certified Developer - Associate (2024)</li>
+      <li>MongoDB Certified Developer (2023)</li>
+      <li>React Advanced Certification (2022)</li>
+    </ul>
+  </section>
+</body>
+</html>

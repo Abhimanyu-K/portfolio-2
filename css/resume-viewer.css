@@ -1,0 +1,171 @@
+/* Resume Viewer Container */
+.resume-viewer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #525659; /* Adobe Reader-style gray background */
+}
+
+/* Resume Toolbar */
+.resume-toolbar {
+  height: 48px;
+  background: #323639;
+  border-bottom: 1px solid #1f1f1f;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--spacing-md);
+  gap: var(--spacing-sm);
+}
+
+/* Toolbar Buttons */
+.resume-toolbar button {
+  height: 36px;
+  padding: 0 var(--spacing-md);
+  background: #3c4043;
+  border: 1px solid #5f6368;
+  border-radius: var(--border-radius-sm);
+  color: #e8eaed;
+  font-size: 13px;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  transition: background var(--transition-fast);
+}
+
+.resume-toolbar button:hover {
+  background: #464a4d;
+}
+
+.resume-toolbar button:active {
+  background: #2d3134;
+}
+
+.resume-toolbar .btn-download {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.resume-toolbar .btn-download:hover {
+  background: var(--color-accent-hover);
+}
+
+/* Zoom Controls */
+.zoom-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  margin-left: auto;
+}
+
+.zoom-display {
+  min-width: 60px;
+  text-align: center;
+  color: #e8eaed;
+  font-size: 13px;
+}
+
+.btn-zoom {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+/* Resume Content Area */
+.resume-content {
+  flex: 1;
+  overflow: auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: var(--spacing-lg);
+}
+
+.resume-content iframe {
+  border: none;
+  background: white;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  max-width: 100%;
+  height: 100%;
+  transition: transform 0.2s;
+}
+
+/* Alternative: HTML Resume Display */
+.resume-content-html {
+  width: 100%;
+  max-width: 800px;
+  background: white;
+  padding: var(--spacing-xl);
+  margin: 0 auto;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+}
+
+/* Print Button */
+.btn-print {
+  background: transparent;
+  border: 1px solid #5f6368;
+}
+
+.btn-print:hover {
+  background: #3c4043;
+}
+
+/* Loading State */
+.resume-loading {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #e8eaed;
+  gap: var(--spacing-md);
+}
+
+.resume-loading .spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #3c4043;
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Error State */
+.resume-error {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #e8eaed;
+  gap: var(--spacing-md);
+  text-align: center;
+  padding: var(--spacing-xl);
+}
+
+.resume-error .error-icon {
+  font-size: 48px;
+}
+
+.resume-error .error-message {
+  font-size: 16px;
+  max-width: 400px;
+  line-height: 1.5;
+}
+
+.resume-error button {
+  margin-top: var(--spacing-md);
+}

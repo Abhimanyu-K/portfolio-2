@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Windows 11</title>
+
+  <!-- CSS in order of specificity -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/desktop.css">
+  <link rel="stylesheet" href="css/icons.css">
+  <link rel="stylesheet" href="css/windows.css">
+  <link rel="stylesheet" href="css/resume-viewer.css">
+  <link rel="stylesheet" href="css/browser.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <!-- Main Desktop Container -->
+  <div id="desktop" class="desktop">
+
+    <!-- Desktop Icons Grid -->
+    <div class="desktop-icons">
+
+      <!-- Resume Icon -->
+      <div class="desktop-icon" data-app="resume" data-window-id="resume-viewer">
+        <div class="icon-image">
+          <div class="icon-placeholder">📄</div>
+        </div>
+        <div class="icon-label">Resume</div>
+      </div>
+
+      <!-- Portfolio Icon -->
+      <div class="desktop-icon" data-app="portfolio" data-window-id="portfolio-browser">
+        <div class="icon-image">
+          <div class="icon-placeholder">🌐</div>
+        </div>
+        <div class="icon-label">Portfolio</div>
+      </div>
+
+    </div>
+
+    <!-- Windows Container (windows will be appended here) -->
+    <div id="windows-container" class="windows-container"></div>
+
+    <!-- Taskbar -->
+    <div class="taskbar">
+
+      <!-- Start Button -->
+      <button class="taskbar-item start-button" id="start-btn">
+        <span class="windows-logo">🪟</span>
+      </button>
+
+      <!-- Running Apps Area -->
+      <div class="taskbar-apps" id="taskbar-apps">
+        <!-- Dynamic app buttons will appear here when windows open -->
+      </div>
+
+      <!-- System Tray -->
+      <div class="taskbar-tray">
+        <!-- Time -->
+        <div class="tray-item time" id="taskbar-time">
+          <div class="time-display">12:00 PM</div>
+          <div class="date-display">3/11/2026</div>
+        </div>
+
+        <!-- System Icons -->
+        <div class="tray-item system-icons">
+          <span class="icon">📶</span>
+          <span class="icon">🔊</span>
+          <span class="icon">🔋</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
